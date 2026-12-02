@@ -1,6 +1,8 @@
 ---
 name: explain-code
-description: Explain code, a project structure or a change to someone learning it. Use only when the user asks for an explanation, including in the same request as writing the code ("write it and explain how it works"). Explains top-down, starting with how the pieces connect, in plain informal language first and formal step-by-step detail only when needed.
+description: Explain code, a project structure or a change top-down: how the pieces connect, one operation end to end, informal first and formal step by step only if needed.
+disable-model-invocation: true
+argument-hint: "[file, folder or topic]"
 ---
 
 # Explain code

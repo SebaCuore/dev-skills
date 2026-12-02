@@ -1,6 +1,8 @@
 ---
 name: write-tests
-description: Write or review unit tests in any language. Use when adding tests, building a feature test-first, reviewing tests written by someone else or by an agent, or when a failing test tempts you to change it. Enforces Arrange-Act-Assert, one rule per test, edge cases, deterministic tests, exact expected values and never weakening a test to make it pass.
+description: Write or review unit tests: test-first, Arrange-Act-Assert, one rule per test, edge cases, deterministic tests, exact expected values, and never weakening a test to make it pass.
+disable-model-invocation: true
+argument-hint: "[class, feature or test file]"
 ---
 
 # Write tests

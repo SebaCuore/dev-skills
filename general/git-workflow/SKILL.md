@@ -1,6 +1,8 @@
 ---
 name: git-workflow
-description: Reference for a solo-developer Git and GitHub workflow in English, with one issue, branch and pull request per task. Use to remind the user or yourself of the next step and the conventions when starting a task, branching, committing, opening or merging a pull request, or cleaning up branches. Does not create issues or write pull request text unless asked.
+description: Reference for the solo-developer Git and GitHub workflow in English: next step and conventions for issues, branches, commits, pull requests, merging and cleanup. Does not create issues or write pull request text unless asked.
+disable-model-invocation: true
+argument-hint: "[step: start, commit, pr, merge]"
 ---
 
 # Git workflow
