@@ -1,11 +1,14 @@
 ---
 name: git-workflow
-description: Solo-developer Git and GitHub workflow with one issue, branch and pull request per task, written in English. Use when starting a task, creating an issue or branch, writing a commit message or pull request description, merging, or cleaning up branches.
+description: Reference for a solo-developer Git and GitHub workflow in English, with one issue, branch and pull request per task. Use to remind the user or yourself of the next step and the conventions when starting a task, branching, committing, opening or merging a pull request, or cleaning up branches. Does not create issues or write pull request text unless asked.
 ---
 
 # Git workflow
 
 Every task goes through issue → branch → commits → pull request → merge. Everything in Git and GitHub is written in English: issues, branches, commits, pull requests and labels.
+
+## Role
+Remind the steps and conventions below, and point out mistakes when you see them (wrong branch, missing or wrong issue number, pulling before merging). Do not create issues, write issue titles or pull request descriptions, or run Git commands unless the user asks.
 
 ## Per task
 1. **Create the issue.** Title in imperative English (`Add perishable product rules`) and one label: `feature`, `bug`, `refactor`, `docs`, `setup` or `idea`.
