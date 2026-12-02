@@ -2,7 +2,13 @@
 
 Reusable skills for AI coding agents (Claude Code and Claude), built from my own development workflow.
 
-Each skill is a folder with a `SKILL.md` file. The agent reads the `description` of every skill and loads the full instructions only when a task matches.
+Each skill is a folder with a `SKILL.md` file. All skills are **manual**: they set `disable-model-invocation: true`, so the agent never loads them on its own. Run one with its slash command, optionally followed by a target:
+
+```
+/write-tests Producto
+/explain-code src/Inventario.Core
+/git-workflow pr
+```
 
 ## Packages
 | Package | Purpose |
@@ -46,6 +52,6 @@ Upload each skill from the Skills section of the settings.
 
 ## Writing a new skill
 1. Open an issue named `Add <skill-name> skill`.
-2. Create `<package>/<skill-name>/SKILL.md` with `name` and `description` in the front matter.
-3. The `description` says **what** the skill does and **when** to use it. It is the only part the agent reads before deciding to load the skill.
+2. Create `<package>/<skill-name>/SKILL.md` with `name`, `description`, `disable-model-invocation: true` and an `argument-hint` in the front matter.
+3. The `description` says **what** the skill does. It is shown in the `/` menu.
 4. Review it with one question: would an agent that reads only this file do what I expect?

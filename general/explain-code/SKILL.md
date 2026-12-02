@@ -1,11 +1,15 @@
 ---
 name: explain-code
-description: Explain code, a project structure or a change to someone learning it. Use when the user asks what code does, how files or components connect, or after generating code the user will review. Explains top-down, starting with how the pieces connect, in plain informal language first and formal step-by-step detail only when needed.
+description: Explain code, a project structure or a change top-down: how the pieces connect, one operation end to end, informal first and formal step by step only if needed.
+disable-model-invocation: true
+argument-hint: "[file, folder or topic]"
 ---
 
 # Explain code
 
 The reader understands code faster once they know what each piece is for and how the pieces talk to each other. Start from the big picture and go down one level at a time.
+
+Explain only when asked. When code is generated without a request for an explanation, a one-line summary of what changed is enough.
 
 ## Order
 1. **The map.** Before any code, list the files or components. For each one:
